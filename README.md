@@ -14,7 +14,7 @@ Shell: fish
 DE: KDE Plasma (Wayland)
 Console: PSP Go
 Location: Costa Rica
-Languages: Kotlin, Python
+Languages: Python
 ```
 
 <p><img alt="#000000" src="https://placehold.co/25x20/000000/000000.png" /><img alt="#000080" src="https://placehold.co/25x20/000080/000080.png" /><img alt="#008080" src="https://placehold.co/25x20/008080/008080.png" /><img alt="#808080" src="https://placehold.co/25x20/808080/808080.png" /><img alt="#c0c0c0" src="https://placehold.co/25x20/c0c0c0/c0c0c0.png" /><img alt="#33ff66" src="https://placehold.co/25x20/33ff66/33ff66.png" /></p>
