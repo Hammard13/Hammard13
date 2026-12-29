@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2500&pause=900&color=33FF66&center=true&vCenter=true&width=650&lines=C%3A%5C%3E+HAMMARD13.EXE;PikaOS+%2B+fish+%2B+KDE;PSP+Go+homebrew+enjoyer;It's+morbin'+time" alt="Hammard13" />
+<img src="https://media1.tenor.com/m/AW5sPuqbVaMAAAAC/dvd-cd.gif" alt="Spinning disc" width="400" />
 
-**`Costa Rica` · `Linux` · `PSP` · `Android`**
+**`Costa Rica` · `Linux` · `Android`**
 
 *If it's old and broken, I probably want to revive it.*
 
@@ -24,7 +24,7 @@ Host      : Acer Nitro ANV15-52
 Shell     : fish
 DE        : KDE Plasma (Wayland)
 CPU / GPU : i5-13420H / RTX 4050
-Console   : PSP Go + ARK-5
+Console   : PSP Go
 ```
 
 ## `~> ls projects/`
